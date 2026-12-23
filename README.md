@@ -38,4 +38,4 @@ My config looks like that thanks to the [Better BepInEx mod](https://sp-mod.com/
 <img width="1920" height="1080" alt="Screenshot 2026-12-23 15-22-02" src="https://github.com/user-attachments/assets/e139e6e8-dbb4-4532-ba9f-b815190183e0" />
 
 ## Installation
-Install the mod by dragging the first folder in the zip into your SPT install directory.
+Install the mod by dragging the folder in the zip into your SPT install directory.
