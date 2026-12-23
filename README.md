@@ -20,6 +20,7 @@ Bepinex config lets you:
 - Set to see the boxes through walls
 - Set a different box color
 - Turn on debug log
+
 If "Enabled" is false in the config at game/raid start, the mod does nothing until you switch it on. The toggle key still works of course.  
 My config looks like that thanks to the [Better BepInEx mod](https://sp-mod.com/mod/3207/better-bepinex).
 
